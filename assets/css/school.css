@@ -1,5 +1,5 @@
 /* EDS: a programme and a reading space. Retain the supplied type and colour system. */
-.school { --page-gutter: clamp(20px, 4vw, 48px); font-family: var(--font-grotesk); font-size: 17px; line-height: 1.5; }
+body.eds.school { --page-gutter: clamp(20px, 4vw, 48px); font-family: var(--font-grotesk); font-size: 17px; line-height: 1.5; }
 .school-header, .school-home, .school-archive, .school-footer { width: min(100%, 1160px); margin-inline: auto; padding-inline: var(--page-gutter); }
 .school-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 24px; }
 .school-header .eds-mark--sm { font-size: 43px; }
@@ -41,10 +41,12 @@
 .year-section { padding-block: 18px 24px; border-top: 1px solid var(--ink); display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 12px 24px; scroll-margin-top: 16px; }
 .year-section h2 { font-size: 22px; font-weight: 500; }
 .year-section .event-list { max-width: 58rem; }
+.year-section .event-line { font-family: var(--font-serif); font-size: 18px; }
+.year-section .event-id, .year-section .event-place { font-family: var(--font-grotesk); font-size: 14px; }
 .year-section .event-list li { padding-block: 7px; }
 .skip-link { position: absolute; left: 1rem; top: -5rem; padding: .5rem; background: var(--bg); color: var(--ink); z-index: 2; }
 .skip-link:focus { top: 1rem; }
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   .school-home, .school-contact, .year-section { grid-template-columns: minmax(0,1fr); }
   .school-home { gap: 24px; padding-top: 8px; }
   .school-intro { max-width: none; }

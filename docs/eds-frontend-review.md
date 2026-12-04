@@ -9,3 +9,5 @@ The visual benchmarks are Ultralight School, The Hmm, SFPC and Strelka, with the
 - No changes to the Purple Shirts page or existing copy; no new dependencies.
 - Four archive entries remain unresolved in docs/archive-locations.md.
 - Forms retain their existing Netlify setup; delivery depends on the hosting configuration.
+
+Browser review: locally reconstructed homepage and sample archive using the uploaded design-kit fonts and the supplied screenshot's photo crop. Chromium rendered at 1440, 768, 390 and 320 CSS pixels with no horizontal overflow. Direct navigation was blocked by the sandbox, so the sample was rendered with inline assets. The live PR preview and form delivery remain untested.
