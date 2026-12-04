@@ -17,7 +17,8 @@ Build the two placeholder pages approved on the design canvas, delivery.school a
 
 ## Decisions
 
-- Copy is taken from the canvas as Ron saved it. Bracketed copy slots that were still empty (the colophon line, the purpleshirts standfirst and meta line) were left out so no brackets ship.
+- Copy is taken from the canvas as Ron saved it. Bracketed copy slots that were still empty (the colophon line and the purpleshirts meta line) were left out so no brackets ship.
+- Follow up commit: Ron's purpleshirts standfirst added word for word under the mark, and as the page description.
 - Photographs are placeholders reused from Ron's other repos: the workshop at the easels (dev-site) and the team on the airfield (2026-site archive). Both are meant to be replaced.
 - The purpleshirts page lives at `/purpleshirts/` here because the live purpleshirts.org repo was not in this session; it is ready to copy across. Its link to the school is relative (`/`) and needs the full school address once moved.
 - The school's purpleshirts links point to https://purpleshirts.org.
