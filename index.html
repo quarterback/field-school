@@ -6,71 +6,49 @@
   <title>Expeditionary Delivery School</title>
   <meta name="description" content="Expeditionary Delivery School is an itinerant school of technological culture and applied technics.">
   <link rel="icon" href="/assets/img/eds-mark-indigo-ink.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/Sprat-CondensedBlack.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/Haskoy-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/eds.css">
+  <link rel="stylesheet" href="/assets/css/school.css">
 </head>
-<body class="eds">
-  <header class="eds-header">
-    <div class="eds-header__inner eds-wrap">
-      <a class="eds-mark eds-mark--sm" href="/"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a>
-      <nav class="eds-nav" aria-label="Primary">
-        <ul>
-          <li><a href="#correspondence">Get in touch</a></li>
-          <li><a href="https://purpleshirts.org">purpleshirts</a></li>
-        </ul>
-      </nav>
+<body class="eds school">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="school-header">
+  <a class="eds-mark eds-mark--sm" href="/" aria-label="Expeditionary Delivery School home"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a>
+  <nav aria-label="Primary"><a href="/past-events/">Past events</a> <a href="/#get-in-touch">Get in touch</a> <a href="https://purpleshirts.org">purpleshirts</a></nav>
+</header>
+<main id="main" class="school-home">
+  <section class="school-intro">
+    <div class="intro-text">
+      <h1>Expeditionary Delivery School</h1>
+      <p class="intro-lede">Expeditionary Delivery School is an itinerant school of technological culture and applied technics.</p>
+      <p>We are interested in how technology shapes contemporary life, how its ownership mediates our desires and relationships, and what possibilities exist for collective agency.</p>
+      <p>Through classes, practicums, critical discussions and experiments, we bring people together to develop their technical abilities, exchange knowledge across cultures and investigate alternative ways of living and working with technology.</p>
     </div>
-  </header>
-
-  <main>
-    <div class="eds-wrap">
-      <div class="eds-title eds-title--course" style="padding-top: clamp(40px, 8vw, 112px)">
-        <h1 class="eds-title__h">Expeditionary Delivery School</h1>
-        <p class="eds-title__standfirst">Expeditionary Delivery School is an itinerant school of technological culture and applied technics.</p>
+    <figure class="intro-photo">
+      <img src="/assets/img/workshop-easels.jpg" width="1600" height="1143" alt="Workshop participants gathered around a presenter at a flip chart easel">
+    </figure>
+  </section>
+  <section class="school-past" aria-labelledby="past-heading">
+    <div class="section-heading"><h2 id="past-heading">Past events</h2><a href="/past-events/">All events, 2019–2026 ↗</a></div>
+    <ul class="event-list">
+<li><span class="event-line"><span class="event-id">EDS 043</span> Participation and Its Discontents <span class="event-place">(Portland, OR)</span></span><span class="event-month">October</span></li>
+<li><span class="event-line"><span class="event-id">EDS 042</span> A City Is a Work of Collective Fiction <span class="event-place">(Portland, OR)</span></span><span class="event-month">October</span></li>
+<li><span class="event-line"><span class="event-id">EDS 041</span> What Became of the Future We Were Building? <span class="event-place">(Ann Arbor, MI)</span></span><span class="event-month">March</span></li>
+    </ul>
+    <p class="small-note">2026</p>
+  </section>
+  <section class="school-contact" id="get-in-touch" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Get in touch</h2>
+    <form class="eds-signup" name="get-in-touch" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="get-in-touch">
+      <label class="eds-field__label" for="email">Email</label>
+      <div class="eds-signup__row">
+        <input class="eds-input" id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+        <button class="eds-action eds-action--solid" type="submit">Sign up</button>
       </div>
-    </div>
-
-    <div class="eds-wrap">
-      <div class="eds-prose" style="margin-left: max(0px, calc((100% - 700px) * 0.36)); padding-bottom: 0">
-        <p class="eds-prose__lede">We are interested in how technology shapes contemporary life, how its ownership mediates our desires and relationships, and what possibilities exist for collective agency.</p>
-        <p>Through classes, practicums, critical discussions and experiments, we bring people together to develop their technical abilities, exchange knowledge across cultures and investigate alternative ways of living and working with technology.</p>
-      </div>
-    </div>
-
-    <div class="eds-wrap">
-      <figure class="eds-figure eds-figure--offset" style="margin-top: clamp(32px, 4vw, 64px); margin-bottom: clamp(56px, 8vw, 120px)">
-        <img src="/assets/img/workshop-easels.jpg" width="1600" height="1143" alt="Workshop participants gathered around a presenter at a flip chart easel" style="width: 100%; height: auto; display: block">
-      </figure>
-    </div>
-
-    <section class="eds-block" id="correspondence">
-      <div class="eds-block__inner eds-wrap">
-        <h2 class="eds-block__title">Get in touch</h2>
-        <form class="eds-signup eds-block__aside" name="get-in-touch" method="POST" data-netlify="true">
-          <input type="hidden" name="form-name" value="get-in-touch">
-          <label class="eds-field__label" for="email">Email</label>
-          <div class="eds-signup__row">
-            <input class="eds-input" id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
-            <button class="eds-action eds-action--solid" type="submit">Sign up</button>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="eds-footer" data-theme="night">
-    <div class="eds-footer__inner eds-wrap">
-      <div class="eds-footer__mark"><a class="eds-mark" href="/" style="font-size: 88px"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a></div>
-      <nav class="eds-footer__nav" aria-label="Footer">
-        <ul>
-          <li><a href="#correspondence">Get in touch</a></li>
-          <li><a href="https://purpleshirts.org">purpleshirts</a></li>
-        </ul>
-      </nav>
-      <p class="eds-footer__colophon">Set in Hasköy, Sprat and Apfel Grotezk.</p>
-    </div>
-  </footer>
+    </form>
+  </section>
+</main>
+<footer class="school-footer"><a href="/">Expeditionary Delivery School</a><a href="/past-events/">Past events</a><a href="/#get-in-touch">Get in touch</a><a href="https://purpleshirts.org">purpleshirts</a></footer>
 </body>
 </html>
