@@ -1,90 +1,76 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="reading">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Strategic Weather Field School</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#1B512D',
-            secondary: '#F0C987',
-            background: '#F8F7F1',
-            foreground: '#0D2818',
-            tertiary: '#89B0AE',
-          },
-          fontFamily: {
-            sans: ['YWFT Mail Sans Light', 'system-ui', 'sans-serif'],
-            heading: ['YWFT Ultramagnetic Expanded', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    @font-face {
-      font-family: 'YWFT Ultramagnetic Expanded';
-      src: url('fonts/ywft-ultramagnetic-expanded-demo.woff2') format('woff2');
-      font-weight: 700;
-      font-style: normal;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'YWFT Mail Sans Light';
-      src: url('fonts/ywft-mail-sans-light-demo.woff2') format('woff2');
-      font-weight: 300;
-      font-style: normal;
-      font-display: swap;
-    }
-    body {
-      font-family: 'YWFT Mail Sans Light', system-ui, sans-serif;
-      background-color: #F8F7F1;
-      color: #0D2818;
-      font-weight: 300;
-    }
-    h1, h2, h3, h4, h5, h6 {
-      font-family: 'YWFT Ultramagnetic Expanded', system-ui, sans-serif;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expeditionary Delivery School</title>
+  <meta name="description" content="Expeditionary Delivery School is an itinerant school of technological culture and applied technics.">
+  <link rel="icon" href="/assets/img/eds-mark-indigo-ink.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Sprat-CondensedBlack.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Haskoy-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/eds.css">
 </head>
-<body class="bg-background text-foreground px-6 py-10 max-w-3xl mx-auto">
-  <h1 class="text-4xl md:text-6xl font-heading mb-6 leading-tight">Strategic Weather Field School</h1>
-  <p class="text-xl mb-6">A short-format, cohort-based field school for people who work across complex systems and want to grow their strategic fluency in real-world conditions.</p>
+<body class="eds">
+  <header class="eds-header">
+    <div class="eds-header__inner eds-wrap">
+      <a class="eds-mark eds-mark--sm" href="/"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a>
+      <nav class="eds-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#correspondence">Get in touch</a></li>
+          <li><a href="https://purpleshirts.org">purpleshirts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-  <section class="mb-12">
-    <h2 class="text-2xl font-heading mb-4">Why Strategic Weather?</h2>
-    <p class="mb-4">Because you work inside shifting conditions—political, technical, cultural—and you're expected to deliver clarity and results anyway. This program is about learning to read those conditions and act skillfully within them.</p>
-    <p>This is not just for designers or strategists. It’s for people doing cross-functional work in policy, ops, infrastructure, delivery, or systems work of any kind.</p>
-  </section>
+  <main>
+    <div class="eds-wrap">
+      <div class="eds-title eds-title--course" style="padding-top: clamp(40px, 8vw, 112px)">
+        <h1 class="eds-title__h">Expeditionary Delivery School</h1>
+        <p class="eds-title__standfirst">Expeditionary Delivery School is an itinerant school of technological culture and applied technics.</p>
+      </div>
+    </div>
 
-  <section class="mb-12">
-    <h2 class="text-2xl font-heading mb-4">What it is</h2>
-    <p class="mb-4">Strategic Weather Field School is a 1.5-day learning experience. You’ll bring what you know, and leave with tools and language to teach others. The program blends applied theory, strategic thinking, and systems awareness in a way that’s useful across roles and sectors.</p>
-    <ul class="list-disc list-inside space-y-2">
-      <li>Evening 1: Arrival and cohort grounding</li>
-      <li>Day 2: Full day of exercises, conversation, and reflection</li>
-      <li>Day 3: Morning synthesis and dispatch</li>
-    </ul>
-  </section>
+    <div class="eds-wrap">
+      <div class="eds-prose" style="margin-left: max(0px, calc((100% - 700px) * 0.36)); padding-bottom: 0">
+        <p class="eds-prose__lede">We are interested in how technology shapes contemporary life, how its ownership mediates our desires and relationships, and what possibilities exist for collective agency.</p>
+        <p>Through classes, practicums, critical discussions and experiments, we bring people together to develop their technical abilities, exchange knowledge across cultures and investigate alternative ways of living and working with technology.</p>
+      </div>
+    </div>
 
-  <section class="mb-12">
-    <h2 class="text-2xl font-heading mb-4">Who it's for</h2>
-    <p class="mb-4">You might be a service designer, policy lead, delivery manager, systems researcher, or just the person everyone turns to when things get unclear. What matters is that you work across systems—and want to get better at doing it with intention and language.</p>
-  </section>
+    <div class="eds-wrap">
+      <figure class="eds-figure eds-figure--offset" style="margin-top: clamp(32px, 4vw, 64px); margin-bottom: clamp(56px, 8vw, 120px)">
+        <img src="/assets/img/workshop-easels.jpg" width="1600" height="1143" alt="Workshop participants gathered around a presenter at a flip chart easel" style="width: 100%; height: auto; display: block">
+      </figure>
+    </div>
 
-  <section>
-    <h2 class="text-2xl font-heading mb-4">What you'll leave with</h2>
-    <ul class="list-disc list-inside space-y-2">
-      <li>A shared vocabulary for strategic, systems-oriented work</li>
-      <li>Tools and prompts to use in your own orgs</li>
-      <li>A peer cohort that spans sectors and disciplines</li>
-      <li>Clarity on how to teach and grow this work inside your context</li>
-    </ul>
-  </section>
+    <section class="eds-block" id="correspondence">
+      <div class="eds-block__inner eds-wrap">
+        <h2 class="eds-block__title">Get in touch</h2>
+        <form class="eds-signup eds-block__aside" name="get-in-touch" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="get-in-touch">
+          <label class="eds-field__label" for="email">Email</label>
+          <div class="eds-signup__row">
+            <input class="eds-input" id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+            <button class="eds-action eds-action--solid" type="submit">Sign up</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="eds-footer" data-theme="night">
+    <div class="eds-footer__inner eds-wrap">
+      <div class="eds-footer__mark"><a class="eds-mark" href="/" style="font-size: 88px"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a></div>
+      <nav class="eds-footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="#correspondence">Get in touch</a></li>
+          <li><a href="https://purpleshirts.org">purpleshirts</a></li>
+        </ul>
+      </nav>
+      <p class="eds-footer__colophon">Set in Hasköy, Sprat and Apfel Grotezk.</p>
+    </div>
+  </footer>
 </body>
 </html>

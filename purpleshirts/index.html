@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="velvet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>purpleshirts, Expeditionary Digital Service</title>
+  <link rel="icon" href="/assets/img/purpleshirts-mark-rebecca-purple.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Haskoy-Italic-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/eds.css">
+  <style>@media (min-width: 961px) { .ps-footer-nav { grid-column: 9 / 13; } }</style>
+</head>
+<body class="eds">
+  <main>
+    <div class="eds-wrap" style="padding-top: clamp(56px, 9vw, 128px); padding-bottom: clamp(56px, 8vw, 112px)">
+      <h1 style="margin: 0">
+        <a class="eds-mark eds-mark--service" href="/purpleshirts/" style="font-size: clamp(64px, 14vw, 208px)"><span class="eds-mark__name">purpleshirts</span><span class="eds-mark__descriptor">Expeditionary Digital Service</span></a>
+      </h1>
+    </div>
+
+    <div class="eds-wrap">
+      <figure class="eds-figure eds-figure--offset" style="margin-top: 0; margin-bottom: clamp(56px, 8vw, 120px)">
+        <img src="/assets/img/team-airfield.jpg" width="2000" height="1500" alt="A team standing together on an airfield in front of a passenger jet" style="width: 100%; height: auto; display: block">
+      </figure>
+    </div>
+
+    <section class="eds-block" id="join">
+      <div class="eds-block__inner eds-wrap">
+        <h2 class="eds-block__title">Join the effort</h2>
+        <form class="eds-signup eds-block__aside" name="join-the-effort" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="join-the-effort">
+          <label class="eds-field__label" for="ps-email">Email</label>
+          <div class="eds-signup__row">
+            <input class="eds-input" id="ps-email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+            <button class="eds-action eds-action--solid" type="submit">Sign up</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="eds-footer" data-theme="night" style="padding-top: 64px">
+    <div class="eds-footer__inner eds-wrap" style="align-items: end">
+      <div class="eds-footer__mark"><a class="eds-mark eds-mark--service eds-mark--sm" href="/purpleshirts/"><span class="eds-mark__name">purpleshirts</span><span class="eds-mark__descriptor">Expeditionary Digital Service</span></a></div>
+      <nav class="eds-footer__nav ps-footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="/">Expeditionary Delivery School</a></li>
+        </ul>
+      </nav>
+      <p class="eds-footer__colophon">Set in Hasköy, Sprat and Apfel Grotezk.</p>
+    </div>
+  </footer>
+</body>
+</html>

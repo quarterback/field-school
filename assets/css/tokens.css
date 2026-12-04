@@ -1,0 +1,46 @@
+/* Expeditionary Delivery School: generated from design-system/tokens.json. Edit the tokens there, then regenerate. */
+:root, [data-theme="reading"] {--bg: var(--white); --bg-soft: var(--banana-cream); --ink: var(--indigo-ink); --ink-soft: var(--rebecca-purple); --mark: var(--dark-magenta); --accent: var(--blaze-orange); --rule: var(--amber-gold); --block: var(--blaze-orange); --on-block: var(--indigo-ink); --indigo-ink: #2e005d; --indigo: #5c008b; --dark-magenta: #8e008b; --princeton-orange: #ff8300; --blaze-orange: #ff6200; --banana-cream: #ffe863; --mustard: #ffe150; --mustard-2: #ffd93d; --bright-amber: #facb2e; --amber-gold: #f5bd1f; --rebecca-purple: #722e9a; --rebecca-purple-2: #682a92; --indigo-velvet: #5d2689; --indigo-velvet-2: #522882; --indigo-velvet-3: #47297b; --white: #ffffff;}
+[data-theme="cream"] {--bg: var(--banana-cream); --bg-soft: var(--white); --ink: var(--indigo-ink); --ink-soft: var(--rebecca-purple-2); --mark: var(--indigo); --accent: var(--dark-magenta); --rule: var(--princeton-orange); --block: var(--indigo-ink); --on-block: var(--banana-cream);}
+[data-theme="night"] {--bg: var(--indigo-ink); --bg-soft: var(--indigo-velvet-3); --ink: var(--white); --ink-soft: var(--amber-gold); --mark: var(--princeton-orange); --accent: var(--blaze-orange); --rule: var(--indigo-velvet); --block: var(--princeton-orange); --on-block: var(--indigo-ink);}
+[data-theme="blaze"] {--bg: var(--blaze-orange); --bg-soft: var(--princeton-orange); --ink: var(--indigo-ink); --ink-soft: var(--indigo-ink); --mark: var(--indigo-ink); --accent: var(--indigo-ink); --rule: var(--indigo-ink); --block: var(--indigo-ink); --on-block: var(--banana-cream);}
+[data-theme="velvet"] {--bg: var(--rebecca-purple); --bg-soft: var(--indigo-velvet-3); --ink: var(--white); --ink-soft: var(--banana-cream); --mark: var(--mustard-2); --accent: var(--amber-gold); --rule: var(--indigo-velvet-3); --block: var(--amber-gold); --on-block: var(--indigo-velvet-3);}
+:root {--space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px; --space-10: 144px; --rule-hair: 1px; --rule-frame: 2px; --radius-none: 0; --wrap-max: 1360px; --grid-columns: 12; --grid-gutter: 24px; --margin-column: 240px; --measure-body: 34em; --measure-standfirst: 24em; --measure-note: 16em; --bp-wide: 1200px; --bp-margin: 960px; --bp-narrow: 600px; --font-mark: "Haskoy", "Helvetica Neue", Arial, sans-serif; --font-extended: "Sprat Extended", "Sprat", Georgia, serif; --font-condensed: "Sprat Condensed", "Sprat", Georgia, serif; --font-serif: "Sprat", Georgia, "Times New Roman", serif; --font-grotesk: "Apfel Grotezk", "Helvetica Neue", Arial, sans-serif;}
+@font-face {font-family: 'Haskoy'; src: url('../fonts/Haskoy-Variable.woff2') format('woff2'); font-weight: 100 800; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Haskoy'; src: url('../fonts/Haskoy-Italic-Variable.woff2') format('woff2'); font-weight: 100 800; font-style: italic; font-display: swap;}
+@font-face {font-family: 'Sprat'; src: url('../fonts/Sprat-Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat'; src: url('../fonts/Sprat-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat'; src: url('../fonts/Sprat-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat'; src: url('../fonts/Sprat-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat'; src: url('../fonts/Sprat-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Condensed'; src: url('../fonts/Sprat-CondesedRegular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Condensed'; src: url('../fonts/Sprat-CondensedMedium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Condensed'; src: url('../fonts/Sprat-CondensedBold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Condensed'; src: url('../fonts/Sprat-CondensedBlack.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Extended'; src: url('../fonts/Sprat-ExtendedLight.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Extended'; src: url('../fonts/Sprat-ExtendedRegular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Extended'; src: url('../fonts/Sprat-ExtendedBold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Sprat Extended'; src: url('../fonts/Sprat-ExtendedBlack.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Apfel Grotezk'; src: url('../fonts/ApfelGrotezk-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Apfel Grotezk'; src: url('../fonts/ApfelGrotezk-Mittel.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Apfel Grotezk'; src: url('../fonts/ApfelGrotezk-Fett.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap;}
+@font-face {font-family: 'Apfel Grotezk'; src: url('../fonts/ApfelGrotezk-Satt.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap;}
+.t-mark-school {font-family: var(--font-mark); font-size: 120px; line-height: 0.8; font-weight: 800; letter-spacing: -0.06em;}
+.t-mark-service {font-family: var(--font-mark); font-size: 92px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; font-style: italic;}
+.t-mark-descriptor {font-family: var(--font-mark); font-size: 20px; line-height: 1.1; font-weight: 500;}
+.t-title-wide {font-family: var(--font-extended); font-size: 48px; line-height: 1.02; font-weight: 700; letter-spacing: -0.01em;}
+.t-display {font-family: var(--font-condensed); font-size: 96px; line-height: 0.92; font-weight: 900; letter-spacing: -0.015em;}
+.t-h2 {font-family: var(--font-condensed); font-size: 44px; line-height: 1.02; font-weight: 700; letter-spacing: -0.01em;}
+.t-quote {font-family: var(--font-condensed); font-size: 34px; line-height: 1.18; font-weight: 400;}
+.t-standfirst {font-family: var(--font-serif); font-size: 30px; line-height: 1.3; font-weight: 300;}
+.t-lede {font-family: var(--font-serif); font-size: 23px; line-height: 1.5; font-weight: 400;}
+.t-h3 {font-family: var(--font-serif); font-size: 26px; line-height: 1.25; font-weight: 500;}
+.t-h4 {font-family: var(--font-serif); font-size: 20px; line-height: 1.35; font-weight: 700;}
+.t-body {font-family: var(--font-serif); font-size: 19px; line-height: 1.6; font-weight: 400;}
+.t-h5 {font-family: var(--font-grotesk); font-size: 17px; line-height: 1.3; font-weight: 700;}
+.t-h6 {font-family: var(--font-grotesk); font-size: 15px; line-height: 1.35; font-weight: 500;}
+.t-nav {font-family: var(--font-grotesk); font-size: 17px; line-height: 1.2; font-weight: 500;}
+.t-meta {font-family: var(--font-grotesk); font-size: 14px; line-height: 1.45; font-weight: 400;}
+.t-note {font-family: var(--font-grotesk); font-size: 13px; line-height: 1.5; font-weight: 400;}
+.t-folio {font-family: var(--font-grotesk); font-size: 12px; line-height: 1.2; font-weight: 400;}
+.t-action {font-family: var(--font-grotesk); font-size: 16px; line-height: 1; font-weight: 700;}
+
