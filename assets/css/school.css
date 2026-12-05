@@ -1,0 +1,57 @@
+/* EDS: a programme and a reading space. Retain the supplied type and colour system. */
+body.eds.school { --page-gutter: clamp(20px, 4vw, 48px); font-family: var(--font-grotesk); font-size: 17px; line-height: 1.5; }
+.school-header, .school-home, .school-archive, .school-footer { width: min(100%, 1160px); margin-inline: auto; padding-inline: var(--page-gutter); }
+.school-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 24px; }
+.school-header .eds-mark--sm { font-size: 43px; }
+.school-header .eds-mark--sm .eds-mark__descriptor { font-size: 10px; }
+.school-header nav, .school-footer, .year-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
+.school-header nav a, .school-footer a, .year-links a, .archive-link a { text-decoration-thickness: 1px; text-decoration-color: currentColor; }
+.school-header nav a[aria-current] { font-weight: 700; }
+.school h1, .school h2, .school h3 { margin: 0; }
+.school h1 { font-family: var(--font-condensed); font-weight: 700; font-size: clamp(38px, 5.6vw, 70px); line-height: .98; letter-spacing: -.02em; }
+.school h2 { font-family: var(--font-grotesk); font-size: 23px; font-weight: 500; line-height: 1.2; }
+.school-home { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); gap: 32px clamp(28px, 5vw, 64px); align-items: start; padding-top: 16px; padding-bottom: 40px; }
+.school-intro { max-width: 35rem; font-family: var(--font-serif); font-size: 18px; line-height: 1.5; }
+.school-intro p { margin: 16px 0 0; }
+.school-intro .intro-lede { font-weight: 500; font-size: 22px; line-height: 1.35; }
+.intro-photo { margin: 20px 0 0; width: 100%; }
+.intro-photo img { display: block; width: 100%; height: auto; }
+.school-past { background: var(--banana-cream); color: var(--indigo-ink); padding: 24px; }
+.index-year { font: 500 16px/1.3 var(--font-grotesk); margin-top: 22px !important; }
+.event-list { list-style: none; padding: 0; margin: 0; }
+.event-list li { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; gap: 4px 16px; padding: 9px 0; }
+.event-line { min-width: 0; overflow-wrap: anywhere; }
+.event-id { font-size: .82em; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 500; margin-right: .35em; }
+.event-place { font-size: .88em; }
+.event-month { font-size: 14px; white-space: nowrap; }
+.school-past .event-list li { grid-template-columns: 1fr; gap: 0; border-bottom: 1px solid var(--indigo-ink); padding: 12px 0; }
+.school-past .event-line { font-family: var(--font-serif); font-size: 20px; line-height: 1.3; }
+.school-past .event-id, .school-past .event-month, .school-past .event-place { font-family: var(--font-grotesk); font-size: 14px; }
+.school-past .event-place { white-space: normal; }
+.school-past .event-month { margin-top: 4px; }
+.archive-link { margin: 18px 0 0; font-size: 16px; }
+.school-contact { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.school-contact .eds-signup { max-width: 30em; }
+.school-contact .eds-input { min-width: 0; }
+.school-contact .eds-action--solid { background: var(--ink); color: var(--bg); }
+.school-footer { padding-block: 20px 32px; border-top: 1px solid var(--ink); }
+.school-archive { padding-block: 16px 40px; }
+.school-archive h1 { font-size: clamp(36px, 4.5vw, 56px); }
+.year-links { margin-block: 18px 24px; }
+.year-section { padding-block: 18px 24px; border-top: 1px solid var(--ink); display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 12px 24px; scroll-margin-top: 16px; }
+.year-section h2 { font-size: 22px; font-weight: 500; }
+.year-section .event-list { max-width: 58rem; }
+.year-section .event-line { font-family: var(--font-serif); font-size: 18px; }
+.year-section .event-id, .year-section .event-place { font-family: var(--font-grotesk); font-size: 14px; }
+.year-section .event-list li { padding-block: 7px; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; padding: .5rem; background: var(--bg); color: var(--ink); z-index: 2; }
+.skip-link:focus { top: 1rem; }
+@media (max-width: 860px) {
+  .school-home, .school-contact, .year-section { grid-template-columns: minmax(0,1fr); }
+  .school-home { gap: 24px; padding-top: 8px; }
+  .school-intro { max-width: none; }
+  .school-past { padding: 20px; }
+  .year-section { gap: 8px; }
+  .year-section .event-list li { grid-template-columns: minmax(0,1fr); gap: 2px; padding-block: 8px; }
+}
+@media (max-width: 360px) { .school-header nav { gap: 8px 14px; } .school-contact .eds-signup__row { flex-direction: column; align-items: stretch; } .school-contact .eds-signup__row .eds-input { flex: auto; width: 100%; } }
