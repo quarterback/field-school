@@ -13,4 +13,4 @@ Placeholder sites for the Expeditionary Delivery School and purpleshirts (Expedi
 - `east-detroit/`: the East Detroit class prototype, unchanged
 - `docs/aar/`: after action records
 
-The signup forms carry Netlify Forms attributes. On Vercel they need an email service's form action instead.
+The site deploys on Vercel. The delivery.school announcement signup opens an email to ron@ronbronson.com until an email service is chosen; swap its form action for that service then. The purpleshirts page here still carries Netlify Forms attributes and needs the same change before it ships.

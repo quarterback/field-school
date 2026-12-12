@@ -18,7 +18,7 @@ Put the delivery.school launch home and archive from the design canvas online, a
 
 - Markup and copy come straight from the canvas after the no slop pass, so the live pages match what Ron reviewed. Layout styles stay inline as they were on the canvas.
 - The archive keeps the `/past-events/` address so existing links still work; the nav labels it Archive.
-- The signup form keeps Netlify Forms attributes (form name `announcements`) because the host is still not chosen.
+- The site is on Vercel, which does not process Netlify Forms, so the announcement signup opens an email to ron@ronbronson.com (subject "Delivery School announcements") until an email service is chosen.
 - Organizational training links to training@delivery.school, which does not exist yet.
 - The purpleshirts page and the older design system stylesheets are untouched.
 
@@ -29,7 +29,8 @@ Put the delivery.school launch home and archive from the design canvas online, a
 
 ## Open items
 
-- Buy delivery.school, connect a host, and set up training@delivery.school.
+- Buy delivery.school, point it at the Vercel project, and set up training@delivery.school.
+- Choose an email service for the announcement signup and replace the mailto form action.
 - PP Neue Montreal needs a commercial license from Pangram Pangram before the site is public.
 - Step labels in the exercise diagram are placeholder wording.
 - Photographs are reused from Ron's other sites and are meant to be replaced.
