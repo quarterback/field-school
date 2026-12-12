@@ -25,6 +25,7 @@ Put the delivery.school launch home and archive from the design canvas online, a
 ## Checks
 
 - Served the folder locally and loaded both pages at 1440px and 390px: no console errors, no failed requests, all fonts and images loaded, no sideways scroll.
+- Follow up commit: asset and page links switched to relative paths so the pages work on any host and when published as a hosted preview page. Checked the preview: styles, fonts and images load, and the nav reaches the archive.
 
 ## Open items
 

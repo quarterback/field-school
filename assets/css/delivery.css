@@ -1,7 +1,7 @@
-@font-face{font-family:"Haskoy";src:url(/assets/fonts/Haskoy-Variable.woff2) format("woff2");font-weight:100 800;font-display:swap}
-@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Book.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Haskoy";src:url(../fonts/Haskoy-Variable.woff2) format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:"Montreal";src:url(../fonts/PPNeueMontreal-Book.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Montreal";src:url(../fonts/PPNeueMontreal-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Montreal";src:url(../fonts/PPNeueMontreal-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
 body{margin:0;background:#FFFFFF}
 nav a{display:inline-flex;align-items:center;min-height:44px}
 a{color:#2E005D;text-underline-offset:3px}a:hover{color:#8E008B}
