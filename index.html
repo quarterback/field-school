@@ -1,55 +1,105 @@
 <!doctype html>
-<html lang="en" data-theme="reading">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Expeditionary Delivery School</title>
-  <meta name="description" content="Expeditionary Delivery School is an itinerant school of technological culture and applied technics.">
-  <link rel="icon" href="/assets/img/eds-mark-indigo-ink.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/eds.css">
-  <link rel="stylesheet" href="/assets/css/school.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expeditionary Delivery School</title>
+<meta name="description" content="Expeditionary Delivery School is an independent professional training program combining technical exercises, systems engineering and institutional practice.">
+<link rel="icon" href="/assets/img/eds-mark-indigo-ink.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/PPNeueMontreal-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/delivery.css">
 </head>
-<body class="eds school">
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="school-header">
-  <a class="eds-mark eds-mark--sm" href="/" aria-label="Expeditionary Delivery School home"><span class="eds-mark__name">EDS</span><span class="eds-mark__descriptor">Expeditionary<br>Delivery<br>School</span></a>
-  <nav aria-label="Primary"><a href="/past-events/">Past events</a><a href="/#get-in-touch">Get in touch</a><a href="https://purpleshirts.org">purpleshirts</a></nav>
+<body>
+<div style="background: #FFFFFF; color: #2E005D; font-family: Montreal, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.5">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 64px); box-sizing: border-box">
+
+<header class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: center; padding: 20px 0">
+<a href="/" aria-label="Expeditionary Delivery School home" style="grid-column: 1 / span 3; display: inline-flex; align-items: flex-end; gap: 8px; text-decoration: none; color: #2E005D; font-family: Haskoy, sans-serif">
+<span style="font-weight: 800; font-size: 40px; line-height: .8; letter-spacing: -0.06em">EDS</span>
+<span style="font-weight: 500; font-size: 10px; line-height: 1.1">Expeditionary<br />Delivery<br />School</span>
+</a>
+<nav aria-label="Primary" style="grid-column: 4 / span 9; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 28px; font-weight: 500; font-size: 16px"><a href="#curriculum">Curriculum</a><a href="#exercises">Exercises</a><a href="#training">Organizational training</a><a href="/past-events/">Archive</a><a href="#contact">Contact</a></nav>
 </header>
-<main id="main" class="school-home">
-  <article class="school-intro">
-    <h1>Expeditionary<br>Delivery School</h1>
-    <p class="intro-lede">Expeditionary Delivery School is an itinerant school of technological culture and applied technics.</p>
-    <p>We are interested in how technology shapes contemporary life, how its ownership mediates our desires and relationships, and what possibilities exist for collective agency.</p>
-    <figure class="intro-photo">
-      <img src="/assets/img/workshop-easels.jpg" width="1600" height="1143" alt="Workshop participants gathered around a presenter at a flip chart easel">
-    </figure>
-    <p>Through classes, practicums, critical discussions and experiments, we bring people together to develop their technical abilities, exchange knowledge across cultures and investigate alternative ways of living and working with technology.</p>
-  </article>
-  <section class="school-past" aria-labelledby="past-heading">
-    <h2 id="past-heading">Past events</h2>
-    <h3 class="index-year">2026</h3>
-    <ul class="event-list">
-<li><span class="event-line"><span class="event-id">EDS 043</span> Participation and Its Discontents <span class="event-place">(Portland, OR)</span></span><span class="event-month">October</span></li>
-<li><span class="event-line"><span class="event-id">EDS 042</span> A City Is a Work of Collective Fiction <span class="event-place">(Portland, OR)</span></span><span class="event-month">October</span></li>
-<li><span class="event-line"><span class="event-id">EDS 041</span> What Became of the Future We Were Building? <span class="event-place">(Ann Arbor, MI)</span></span><span class="event-month">March</span></li>
-<li><span class="event-line"><span class="event-id">EDS 040</span> Some Things Just Need Fixing <span class="event-place">(Online)</span></span><span class="event-month">January</span></li>
-<li><span class="event-line"><span class="event-id">EDS 039</span> A Day of Collective Study <span class="event-place">(Cambridge, MA)</span></span><span class="event-month">January</span></li>
-    </ul>
-    <p class="archive-link"><a href="/past-events/">All past events, 2019–2026</a></p>
-  </section>
-  <section class="school-contact" id="get-in-touch" aria-labelledby="contact-heading">
-    <h2 id="contact-heading">Get in touch</h2>
-    <form class="eds-signup" name="get-in-touch" method="POST" data-netlify="true">
-      <input type="hidden" name="form-name" value="get-in-touch">
-      <label class="eds-field__label" for="email">Email</label>
-      <div class="eds-signup__row">
-        <input class="eds-input" id="email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
-        <button class="eds-action eds-action--solid" type="submit">Sign up</button>
-      </div>
-    </form>
-  </section>
-</main>
-<footer class="school-footer"><a href="/">Expeditionary Delivery School</a><a href="/past-events/">Past events</a><a href="/#get-in-touch">Get in touch</a><a href="https://purpleshirts.org">purpleshirts</a></footer>
+
+<section class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 32px; align-items: start; padding: 56px 0 96px">
+<div style="grid-column: 1 / span 6; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-weight: 600; font-size: 48px; line-height: 1.05; letter-spacing: -0.02em">Mission engineering and applied technology.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.45; font-weight: 500">Expeditionary Delivery School is an independent professional training program combining technical exercises, systems engineering and institutional practice.</p>
+<p style="margin: 0; max-width: 34em">Participants work in teams to investigate unfamiliar systems, solve complex technical problems and develop interventions in simulated operating environments. Exercises use functioning applications, synthetic data and contemporary software development tools.</p>
+</div>
+<img src="/assets/img/east-detroit-operations.jpg" alt="Screenshot of the East Detroit municipal operations environment used in exercises" style="grid-column: 7 / span 6; display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; box-shadow: 0 0 0 1px #E6DDF0">
+</section>
+
+<section id="curriculum" aria-labelledby="cur" style="padding: 0 0 96px">
+<h2 id="cur" style="margin: 0 0 24px; font-weight: 600; font-size: 28px; line-height: 1.15">Curriculum</h2>
+<div class="g12 band" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr))">
+<div style="grid-column: span 6; display: flex; flex-direction: column; gap: 12px; padding: 32px 40px 40px; background: #2E005D; color: #FFFFFF; box-sizing: border-box"><h3 style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">Mission engineering</h3><p style="margin: 0; max-width: 28em">Model complex systems, examine operational dependencies and evaluate alternative approaches to solving problems.</p></div>
+<div style="grid-column: span 6; display: flex; flex-direction: column; gap: 12px; padding: 32px 40px 40px; background: #FFE863; color: #2E005D; box-sizing: border-box"><h3 style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">OTTER — Technical exercises</h3><p style="margin: 0; max-width: 28em">Investigate, modify and defend functioning software systems through open-ended, team-based challenges.</p></div>
+<div style="grid-column: span 4; display: flex; flex-direction: column; gap: 12px; padding: 32px 40px 40px; background: #8E008B; color: #FFFFFF; box-sizing: border-box"><h3 style="margin: 0; font-weight: 600; font-size: 20px; line-height: 1.2">Technology commissioning</h3><p style="margin: 0">Evaluate technical proposals, oversee software development and make informed decisions about technology acquisition.</p></div>
+<div style="grid-column: span 4; display: flex; flex-direction: column; gap: 12px; padding: 32px 40px 40px; background: #FF8300; color: #2E005D; box-sizing: border-box"><h3 style="margin: 0; font-weight: 600; font-size: 20px; line-height: 1.2">Data and applied AI</h3><p style="margin: 0">Work with complex datasets, develop data models, integrate AI capabilities and evaluate automated processes.</p></div>
+<div style="grid-column: span 4; display: flex; flex-direction: column; gap: 12px; padding: 32px 40px 40px; background: #722E9A; color: #FFFFFF; box-sizing: border-box"><h3 style="margin: 0; font-weight: 600; font-size: 20px; line-height: 1.2">Reliability and resilience</h3><p style="margin: 0">Investigate system failures, maintain service continuity and develop recovery strategies.</p></div>
+</div>
+</section>
+
+<section id="exercises" aria-labelledby="exe" class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px; padding: 0 0 104px">
+<h2 id="exe" style="grid-column: 1 / span 12; margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">How exercises work</h2>
+<div class="flow" role="img" aria-label="An exercise runs from a synthetic population, through a simulated operating environment, to the participant team, and ends in an after action review. Exercise control runs under the environment and the team with scenario injects, changing conditions, and observation and scoring" style="grid-column: 1 / span 12; display: grid; grid-template-columns: minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr); column-gap: 12px; align-items: stretch">
+<div style="padding: 24px; border: 2px solid #2E005D"><span style="display: block; font-weight: 600; font-size: 20px; line-height: 1.2">Synthetic population</span><span style="display: block; margin-top: 8px; font-size: 14px">Residents, cases and records</span></div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="align-self: center; fill: none; stroke: #2E005D; stroke-width: 2"><path d="M9 5 L16 12 L9 19"></path></svg><div style="padding: 24px; border: 2px solid #2E005D"><span style="display: block; font-weight: 600; font-size: 20px; line-height: 1.2">Simulated operating environment</span><span style="display: block; margin-top: 8px; font-size: 14px">Functioning applications and synthetic data</span></div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="align-self: center; fill: none; stroke: #2E005D; stroke-width: 2"><path d="M9 5 L16 12 L9 19"></path></svg><div style="padding: 24px; border: 2px solid #2E005D"><span style="display: block; font-weight: 600; font-size: 20px; line-height: 1.2">Participant team</span><span style="display: block; margin-top: 8px; font-size: 14px">Engineering, IT, design, policy and administration</span></div><svg class="late" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="align-self: center; fill: none; stroke: #2E005D; stroke-width: 2"><path d="M9 5 L16 12 L9 19"></path></svg><div class="late" style="padding: 24px; border: 2px solid #2E005D"><span style="display: block; font-weight: 600; font-size: 20px; line-height: 1.2">After action review</span><span style="display: block; margin-top: 8px; font-size: 14px">Decisions and outcomes, examined</span></div>
+<div style="grid-column: 3 / span 3; padding: 20px 24px 24px; background: #F4EEF9"><span style="display: block; font-weight: 600; font-size: 20px; line-height: 1.2">Exercise control</span><ul style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.6"><li>Scenario injects</li><li>Changing conditions</li><li>Observation and scoring</li></ul></div>
+</div>
+<img src="/assets/img/absaroka-business-exchange.jpg" alt="Screenshot of the Absaroka Business Exchange, a training environment for commissioning exercises" style="grid-column: 1 / span 6; display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; box-shadow: 0 0 0 1px #E6DDF0">
+<img src="/assets/img/east-detroit-map.jpg" alt="Map of East Detroit, the simulated city and county used in exercises" style="grid-column: 7 / span 6; display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top">
+</section>
+
+</div>
+<section id="training" aria-labelledby="org" class="dk" style="margin: 0 0 104px; background: #2E005D; color: #FFFFFF">
+<div class="g12" style="max-width: 1440px; margin: 0 auto; padding: 88px clamp(20px, 4.5vw, 64px); box-sizing: border-box; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 32px">
+<div style="grid-column: 1 / span 6; display: flex; flex-direction: column; gap: 20px">
+<h2 id="org" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">Organizational training</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.45">Organizations may commission exercises tailored to their technical environments, operational responsibilities and training objectives.</p>
+<a href="mailto:training@delivery.school" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #FFE863; color: #2E005D; font-weight: 600; text-decoration: none">Email us about training</a>
+</div>
+<div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 12px; align-self: start">
+<h3 style="margin: 0; font-weight: 600; font-size: 20px; line-height: 1.2">Participation</h3>
+<p style="margin: 0">The program welcomes applicants from all professional backgrounds. Exercises bring together practitioners in engineering, IT, design, policy, administration and organizational leadership.</p>
+</div>
+</div>
+</section>
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4.5vw, 64px); box-sizing: border-box">
+
+<section aria-labelledby="arc" class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px; padding: 0 0 104px">
+<div style="grid-column: 1 / span 12; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<h2 id="arc" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">Archive</h2>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 24px"><span>Previous programs, 2019–2026.</span><a href="/past-events/" style="font-weight: 500">Full archive</a></span>
+</div>
+<img src="/assets/img/workshop-easels.jpg" alt="Practitioners gathered around a flip chart during a program" style="grid-column: 1 / span 7; display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+<img src="/assets/img/team-airfield.jpg" alt="A team working together on an airfield during a program" style="grid-column: 8 / span 5; display: block; width: 100%; height: 100%; object-fit: cover">
+</section>
+
+<section id="contact" aria-labelledby="con" class="g12" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px; padding: 0 0 88px">
+<div style="grid-column: 1 / span 4; display: flex; flex-direction: column; gap: 10px">
+<h2 id="con" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.15">Contact</h2>
+<p style="margin: 0">Participation, organizational training and commissioned exercises.</p>
+</div>
+<div style="grid-column: 5 / span 3; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-weight: 600; font-size: 20px; line-height: 1.2">Program 2027</h3>
+<p style="margin: 0">Applications and exercise schedules forthcoming.</p>
+</div>
+<form name="announcements" method="POST" data-netlify="true" style="grid-column: 9 / span 4; display: flex; flex-direction: column; gap: 8px">
+<label for="l-email" style="font-weight: 500">Email</label>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<input id="l-email" name="email" type="email" autocomplete="email" required style="flex: 1 1 180px; min-height: 48px; padding: 0 14px; border: 2px solid #2E005D; background: #FFFFFF; font: inherit; color: #2E005D">
+<button type="submit" style="min-height: 48px; padding: 0 22px; border: 0; background: #2E005D; color: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Sign up</button>
+</div>
+</form>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 0 0 40px; font-size: 14px">
+<span>Expeditionary Delivery School</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px"><a href="/past-events/">Archive</a><a href="https://purpleshirts.org">Purple Shirts</a></nav>
+</footer>
+
+</div>
+</div>
 </body>
 </html>

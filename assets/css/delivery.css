@@ -1,0 +1,9 @@
+@font-face{font-family:"Haskoy";src:url(/assets/fonts/Haskoy-Variable.woff2) format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Book.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Montreal";src:url(/assets/fonts/PPNeueMontreal-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+body{margin:0;background:#FFFFFF}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+a{color:#2E005D;text-underline-offset:3px}a:hover{color:#8E008B}
+.dk a{color:#FFFFFF}.dk a:hover{color:#FFE863}
+@media (max-width:900px){.g12{grid-template-columns:minmax(0,1fr)!important;row-gap:24px!important}.g12>*{grid-column:1/-1!important}nav[aria-label=Primary]{justify-content:flex-start!important;gap:0 20px!important}.band{row-gap:0!important}.flow{grid-template-columns:minmax(0,1fr)!important}.flow>*{grid-column:1/-1!important}.flow svg{transform:rotate(90deg);justify-self:center}.flow .late{order:2}}
